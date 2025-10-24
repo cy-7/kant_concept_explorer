@@ -1,0 +1,9 @@
+streamlit
+gensim
+nltk
+scikit-learn
+plotly
+pandas
+numpy
+
+
